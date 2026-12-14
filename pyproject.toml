@@ -1,0 +1,4 @@
+[project]
+name = "qusez"
+version = "0.1.0"
+description = "qusez: compact text utility for ansi strip (python)"
